@@ -1,18 +1,17 @@
 package com.aravind.cruddemo.service;
 
 import com.aravind.cruddemo.entity.Clan;
-import com.aravind.cruddemo.repository.MainRepository;
+import com.aravind.cruddemo.repository.ClanRepository;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
 import java.util.Optional;
-import java.util.concurrent.TimeUnit;
 
 @Service
-public class MainService {
+public class ClanService {
 
     @Autowired
-    MainRepository repo;
+    ClanRepository repo;
 
     public Clan add(Clan clan){
         return repo.save(clan);

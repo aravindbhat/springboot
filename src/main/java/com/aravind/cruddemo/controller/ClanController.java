@@ -1,7 +1,7 @@
 package com.aravind.cruddemo.controller;
 
 import com.aravind.cruddemo.entity.Clan;
-import com.aravind.cruddemo.service.MainService;
+import com.aravind.cruddemo.service.ClanService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.*;
 
@@ -10,10 +10,10 @@ import java.util.Iterator;
 import java.util.Optional;
 
 @RestController
-public class MainController {
+public class ClanController {
 
     @Autowired
-    MainService service;
+    ClanService service;
     @RequestMapping(method = RequestMethod.GET, path = "/healtcheck")
     public String helathcheck(){
         System.out.println("It Is healthy!!!!");

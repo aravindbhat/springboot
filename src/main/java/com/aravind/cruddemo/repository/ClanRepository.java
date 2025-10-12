@@ -12,7 +12,7 @@ import java.sql.Timestamp;
 import java.util.Optional;
 
 @Repository
-public interface MainRepository extends CrudRepository<Clan,Integer> {
+public interface ClanRepository extends CrudRepository<Clan,Integer> {
     Optional<Clan> findByName(String name);
     @Transactional
     @Modifying
