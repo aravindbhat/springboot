@@ -14,7 +14,7 @@ import java.sql.Timestamp;
 public class Person {
     @Id
     private int pId;
-    private String fullName;
+    private Fullname fullName;
     private String fatherName;
     private String motherName;
     private String gender;
@@ -22,12 +22,13 @@ public class Person {
     private Timestamp birthDate;
     private Timestamp created_at;
     private Timestamp lastUpdated_at;
-    //private String clan;
+
+    //private Clan clan;
 
 
     public Person() {}
 
-    public Person(int pId, String fullName, String fatherName, String motherName, String gender, long phoneNumber, Timestamp birthDate, Timestamp created_at, Timestamp lastUpdated_at) {
+    public Person(int pId, Fullname fullName, String fatherName, String motherName, String gender, long phoneNumber, Timestamp birthDate, Timestamp created_at, Timestamp lastUpdated_at) {
         this.pId = pId;
         this.fullName = fullName;
         this.fatherName = fatherName;
@@ -51,7 +52,9 @@ public class Person {
         return created_at;
     }
 
-
+    public Timestamp getBirthDate() {
+        return birthDate;
+    }
 
     public long getPhoneNumber() {
         return phoneNumber;
@@ -69,12 +72,8 @@ public class Person {
         return fatherName;
     }
 
-    public String getFullName() {
+    public Fullname getFullName() {
         return fullName;
-    }
-
-    public Timestamp getBirthDate() {
-        return birthDate;
     }
 
     public void setpId(int pId) {
@@ -88,8 +87,6 @@ public class Person {
     public void setCreated_at(Timestamp created_at) {
         this.created_at = created_at;
     }
-
-
 
     public void setBirthDate(Timestamp birthDate) {
         this.birthDate = birthDate;
@@ -107,19 +104,19 @@ public class Person {
         this.motherName = motherName;
     }
 
-    public void setFullName(String fullName) {
-        this.fullName = fullName;
-    }
-
     public void setFatherName(String fatherName) {
         this.fatherName = fatherName;
+    }
+
+    public void setFullName(Fullname fullName) {
+        this.fullName = fullName;
     }
 
     @Override
     public String toString() {
         return "Person{" +
                 "pId=" + pId +
-                ", fullName='" + fullName + '\'' +
+                ", fullName=" + fullName +
                 ", fatherName='" + fatherName + '\'' +
                 ", motherName='" + motherName + '\'' +
                 ", gender='" + gender + '\'' +

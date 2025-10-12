@@ -8,5 +8,5 @@ import java.util.Optional;
 
 @Repository
 public interface PersonRepository extends CrudRepository<Person,Integer> {
-    Iterable<Optional<Person>> findByFullName(String fullName);
+    //Iterable<Optional<Person>> findByFullName(String fullName);
 }

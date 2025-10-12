@@ -23,9 +23,9 @@ public class PersonService {
         return personRepo.findById(pId);
     }
 
-    public Iterable<Optional<Person>> getPersonByName(String name){
+    /*public Iterable<Optional<Person>> getPersonByName(String name){
         return personRepo.findByFullName(name);
-    }
+    }*/
 
 
 }

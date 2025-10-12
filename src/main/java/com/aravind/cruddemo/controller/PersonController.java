@@ -33,8 +33,8 @@ public class PersonController {
         return personService.getPersonById(pId);
     }
 
-    @GetMapping("/getpersonbyname")
+   /* @GetMapping("/getpersonbyname")
     public Iterable<Optional<Person>> getPersonByName(@RequestParam("name") String name){
         return personService.getPersonByName(name);
-    }
+    }*/
 }
